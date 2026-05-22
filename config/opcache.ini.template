@@ -1,0 +1,27 @@
+; OPCache Configuration Template
+; Variables will be replaced based on hosting tier:
+; - ${OPCACHE_MEMORY_CONSUMPTION}
+; - ${OPCACHE_MAX_ACCELERATED_FILES}
+
+; Enable OPCache
+opcache.enable=1
+opcache.enable_cli=1
+
+; Memory settings
+opcache.memory_consumption=${OPCACHE_MEMORY_CONSUMPTION}
+opcache.interned_strings_buffer=16
+opcache.max_accelerated_files=${OPCACHE_MAX_ACCELERATED_FILES}
+
+; Performance
+opcache.revalidate_freq=2
+opcache.validate_timestamps=1
+opcache.save_comments=1
+opcache.fast_shutdown=1
+opcache.optimization_level=0xFFFFFFFF
+opcache.jit_buffer_size=64M
+opcache.jit=tracing
+
+; File cache (optional, for persistent cache across restarts)
+; opcache.file_cache=/tmp/opcache
+; opcache.file_cache_only=0
+; opcache.file_cache_consistency_checks=1
